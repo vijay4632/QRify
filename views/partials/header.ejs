@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QRify - Premium QR Code Generation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/" class="logo">QRify</a>
+    <div class="nav-links">
+      <% if (typeof user != 'undefined' && user) { %>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/auth/logout" class="btn btn-outline" style="margin-left: 1rem; padding: 0.5rem 1rem;">Logout</a>
+      <% } else { %>
+        <a href="/auth/login">Login</a>
+        <a href="/auth/signup" class="btn" style="margin-left: 1rem; padding: 0.5rem 1rem;">Sign Up</a>
+      <% } %>
+    </div>
+  </nav>
+  <main class="container">

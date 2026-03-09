@@ -1,0 +1,13 @@
+<%- include('partials/header') %>
+    <div class="container" style="display: flex; justify-content: center; align-items: center; min-height: 60vh;">
+        <div class="card" style="text-align: center; max-width: 500px; width: 100%;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">⚠️</div>
+            <h2 style="margin-bottom: 1rem;">Oops! Something went wrong.</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem;">
+                <%= typeof message !=='undefined' ? message : 'The page or QR code you are looking for is unavailable.'
+                    %>
+            </p>
+            <a href="/" class="btn">Return to Home</a>
+        </div>
+    </div>
+    <%- include('partials/footer') %>

@@ -1,0 +1,24 @@
+<%- include('../partials/header') %>
+    <div class="container" style="display: flex; justify-content: center; align-items: center; min-height: 60vh;">
+        <div class="card" style="width: 100%; max-width: 600px; text-align: center;">
+            <span class="badge" style="margin-bottom: 1rem; display: inline-block;">
+                <%= qrData.type %>
+            </span>
+            <h2 style="margin-bottom: 2rem;">
+                <%= qrData.title %>
+            </h2>
+
+            <div
+                style="background: rgba(15, 23, 42, 0.5); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 2rem;">
+                <pre
+                    style="white-space: pre-wrap; font-family: inherit; font-size: 1.1rem; color: var(--text-main); word-break: break-word;"><%= qrData.content %></pre>
+            </div>
+
+            <% if (qrData.type==='phone' ) { %>
+                <a href="tel:<%= qrData.content %>" class="btn" style="width: 100%;">Call Now</a>
+                <% } else if (qrData.type==='email' ) { %>
+                    <a href="mailto:<%= qrData.content %>" class="btn" style="width: 100%;">Send Email</a>
+                    <% } %>
+        </div>
+    </div>
+    <%- include('../partials/footer') %>
